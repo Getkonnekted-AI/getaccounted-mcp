@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "za.co.getaccounted/sa-tax",
+  "title": "GetAccountED",
+  "description": "SA accounting and tax: free SARS tax tools, plus your own GetAccountED books after sign-in.",
+  "version": "1.1.1",
+  "websiteUrl": "https://getaccounted.co.za/ai.html",
+  "icons": [
+    {
+      "src": "https://getaccounted.co.za/brand/getaccounted-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "light"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getaccounted.co.za/api/mcp/tax",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for the tax tools: Bearer gat_\u2026 key from https://getaccounted.co.za/ai.html. The books tools use OAuth sign-in instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Getkonnekted-AI/getaccounted-mcp",
+    "source": "github"
+  }
+}

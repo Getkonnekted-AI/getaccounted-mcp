@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "getaccounted": {
+      "url": "https://getaccounted.co.za/api/mcp/tax",
+      "headers": { "Authorization": "Bearer gat_YOUR_KEY_OPTIONAL" }
+    }
+  }
+}
