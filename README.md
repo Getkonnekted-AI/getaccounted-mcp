@@ -1,5 +1,7 @@
 # GetAccountED — South African accounting and tax (MCP server)
 
+[![mcptry](https://mcptry.com/badge/za.co.getaccounted/sa-tax)](https://mcptry.com/servers/za.co.getaccounted/sa-tax)
+
 Free SARS tax tools for any AI assistant, plus your own GetAccountED books after sign-in.
 
 **Server URL (Streamable HTTP):** `https://getaccounted.co.za/api/mcp/tax`
