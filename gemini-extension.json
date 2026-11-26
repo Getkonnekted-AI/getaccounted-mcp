@@ -1,0 +1,11 @@
+{
+  "name": "getaccounted-sa-tax",
+  "version": "1.1.2",
+  "description": "South African tax and accounting: free SARS tools (PAYE, UIF, VAT, due dates, reference checks) and, after sign-in, your own GetAccountED books",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "getaccounted-sa-tax": {
+      "httpUrl": "https://getaccounted.co.za/api/mcp/tax"
+    }
+  }
+}
